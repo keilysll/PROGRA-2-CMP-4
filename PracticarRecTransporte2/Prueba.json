@@ -1,0 +1,19 @@
+{
+  "placa": "F1",
+  "tipo": "furgon",
+  "disponible": 8,
+  "paquetes": [
+    {
+      "id": 1,
+      "tipo": "normal",
+      "kg": 5,
+      "costo": 10
+    },
+    {
+      "id": 2,
+      "tipo": "normal",
+      "kg": 7,
+      "costo": 14
+    }
+  ]
+}
