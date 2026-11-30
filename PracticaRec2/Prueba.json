@@ -1,0 +1,33 @@
+{
+  "nombre": "LogiRed",
+  "vehiculos": [
+    {
+      "placa": "M1",
+      "tipo": "moto",
+      "capacidadMaxima": 50,
+      "pesoActual": 0
+    },
+    {
+      "placa": "C1",
+      "tipo": "camion",
+      "capacidadMaxima": 5000,
+      "pesoActual": 0
+    }
+  ],
+  "paquetes": [
+    {
+      "id": 1,
+      "peso": 10,
+      "destino": "La Paz",
+      "tipo": "estandar",
+      "costoExtra": 0
+    },
+    {
+      "id": 2,
+      "peso": 20,
+      "destino": "Santa Cruz",
+      "tipo": "fragil",
+      "costoExtra": 50
+    }
+  ]
+}
