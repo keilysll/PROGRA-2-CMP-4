@@ -1,0 +1,23 @@
+{
+  "biblioteca": "Central",
+  "materiales": [
+    {
+      "codigo": "L1",
+      "titulo": "C++ Moderno",
+      "tipo": "libro",
+      "autor": "Bjarne"
+    },
+    {
+      "codigo": "R1",
+      "titulo": "National Geographic",
+      "tipo": "revista",
+      "edicion": 150
+    },
+    {
+      "codigo": "L2",
+      "titulo": "Clean Code",
+      "tipo": "libro",
+      "autor": "Robert"
+    }
+  ]
+}
