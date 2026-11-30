@@ -1,0 +1,24 @@
+{
+  "nombre": "ana",
+  "saldo": 30,
+  "cupones": [
+    {
+      "tipo": "bebida",
+      "unidades": 0
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "tipo": "bebida",
+      "cantidad": 2,
+      "costo": 0
+    },
+    {
+      "id": 2,
+      "tipo": "bebida",
+      "cantidad": 3,
+      "costo": 10
+    }
+  ]
+}
