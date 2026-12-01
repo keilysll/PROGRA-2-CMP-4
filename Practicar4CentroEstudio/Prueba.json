@@ -1,0 +1,19 @@
+{
+  "nombre": "ana",
+  "tipo": "basico",
+  "saldo": 5,
+  "reservas": [
+    {
+      "id": 1,
+      "sala": "S1",
+      "personas": 3,
+      "costo": 15
+    },
+    {
+      "id": 2,
+      "sala": "S3",
+      "personas": 2,
+      "costo": 10
+    }
+  ]
+}
